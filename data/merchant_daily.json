@@ -1,8 +1,8 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T00:48:29.583791+08:00",
-  "server_now": 1795884509,
-  "active_round": "20:00-24:00",
+  "updated_at": "2026-11-29T15:11:50.899080+08:00",
+  "server_now": 1795936310,
+  "active_round": "12:00-16:00",
   "rounds": {
     "1": {
       "label": "08:00-12:00",
@@ -26,47 +26,14 @@
           "type": "特制咕噜球",
           "high_value": false,
           "recommend": true,
-          "remain": "已结束",
+          "remain": "8小时48分钟",
           "image": "https://patchwiki.biligame.com/images/rocom/thumb/7/79/kdfs6bmfy54gk7ak70arjxug91zv1z5.png/100px-Img_lumangqiu.png"
-        },
-        {
-          "name": "神奇的蛋",
-          "price": "36000",
-          "limit": "5",
-          "desc": "蕴含着难以捉摸的魔力，不知道可以孵化出哪种精灵。",
-          "type": "精灵蛋",
-          "high_value": false,
-          "recommend": false,
-          "remain": "已结束",
-          "image": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
         }
       ]
     },
     "2": {
       "label": "12:00-16:00",
       "items": [
-        {
-          "name": "国王球",
-          "price": "16w",
-          "limit": "3",
-          "desc": "昂贵且好用的咕噜球，能十分轻易地捕捉精灵，并能提升精灵的天分。 曾经专供贵族使用，制作方法不明。",
-          "type": "咕噜球",
-          "high_value": false,
-          "recommend": true,
-          "remain": "已结束",
-          "image": "https://patchwiki.biligame.com/images/rocom/thumb/2/2e/jygbfxpdbup5weqy4zaqnyaw2fcfyrq.png/100px-100255.png"
-        },
-        {
-          "name": "黄石榴石",
-          "price": "1000",
-          "limit": "100",
-          "desc": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 特殊的晶体排列解构，精灵打喷嚏可能会令这种晶体发生爆炸。",
-          "type": "炼金材料",
-          "high_value": false,
-          "recommend": true,
-          "remain": "已结束",
-          "image": "https://patchwiki.biligame.com/images/rocom/thumb/f/f3/c5x5f0lgk33ly801m8w1n9aod8ny4sh.png/100px-100683.png"
-        },
         {
           "name": "紫莲刚玉",
           "price": "1000",
@@ -75,7 +42,7 @@
           "type": "炼金材料",
           "high_value": false,
           "recommend": true,
-          "remain": "已结束",
+          "remain": "0小时48分钟",
           "image": "https://patchwiki.biligame.com/images/rocom/thumb/9/9c/s7ej54xr4magmv0h0zag15jah6avwlc.png/100px-100682.png"
         }
       ]
