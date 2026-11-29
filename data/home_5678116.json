@@ -1,6 +1,6 @@
 {
  "uid": "5678116",
- "fetched_at": "2026-11-29T08:38:45Z",
+ "fetched_at": "2026-11-29T17:42:18Z",
  "source": "rocodex.org (免费)",
  "quota_remaining": 2,
  "from_cache": false,
@@ -9,7 +9,7 @@
   "homeName": "牢大",
   "roomLevel": 5,
   "homeLevel": 25,
-  "homeExperience": 1979074,
+  "homeExperience": 1997074,
   "comfortLevel": 100520,
   "residentPetCount": 11,
   "guardianPetName": "",
@@ -31,9 +31,9 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3545/image.png"
    },
    {
@@ -47,7 +47,7 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 13,
+    "feedRound": 14,
     "status": 1701,
     "statusText": "状态 1701",
     "icon": "/images/spirits/3071/image.png"
@@ -62,10 +62,10 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
-    "feedRound": 13,
-    "status": 1702,
-    "statusText": "已驻守",
+    "haveEgg": false,
+    "feedRound": 14,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3600/image.png"
    },
    {
@@ -79,9 +79,9 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 15,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 16,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3546/image.png"
    },
    {
@@ -95,9 +95,9 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 21,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 22,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3216/image.png"
    },
    {
@@ -110,7 +110,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": false,
+    "haveEgg": true,
     "feedRound": 24,
     "status": 1702,
     "statusText": "已驻守",
@@ -127,7 +127,7 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 25,
+    "feedRound": 26,
     "status": 1701,
     "statusText": "状态 1701",
     "icon": "/images/spirits/3115/image.png"
@@ -143,9 +143,9 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 3,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 4,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3599/image.png"
    },
    {
@@ -174,10 +174,10 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": false,
-    "feedRound": 24,
-    "status": 1702,
-    "statusText": "已驻守",
+    "haveEgg": true,
+    "feedRound": 25,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3117/image.png"
    },
    {
@@ -191,9 +191,9 @@
     "energy": 10,
     "mutationName": "普通",
     "haveEgg": false,
-    "feedRound": 25,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 26,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3526/image.png"
    }
   ],
@@ -350,9 +350,9 @@
    }
   ],
   "meta": {
-   "taskId": "tsk_dn7k4y9xby36_36zg",
-   "createdAt": "2026-11-29T08:38:44.033Z",
-   "finishedAt": "2026-11-29T08:38:45.131Z"
+   "taskId": "tsk_dn7vp4aibdr8_3pns",
+   "createdAt": "2026-11-29T17:42:16.621Z",
+   "finishedAt": "2026-11-29T17:42:17.700Z"
   }
  }
 }
