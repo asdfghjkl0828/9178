@@ -1,5 +1,12 @@
 {
- "updated_at": "2026-12-03T11:21:00Z",
+ "updated_at": "2026-12-04T07:48:52Z",
  "source": "rocodex.org (免费自动抓取)",
- "uids": []
+ "uids": [
+  {
+   "uid": "5678116",
+   "homeName": "牢大",
+   "homeLevel": 25,
+   "ok": true
+  }
+ ]
 }
