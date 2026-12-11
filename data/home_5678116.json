@@ -1,6 +1,6 @@
 {
  "uid": "5678116",
- "fetched_at": "2026-12-10T09:26:13Z",
+ "fetched_at": "2026-12-11T03:18:33Z",
  "source": "rocodex.org (免费)",
  "quota_remaining": 2,
  "from_cache": false,
@@ -46,7 +46,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 25,
     "status": 1702,
     "statusText": "已驻守",
@@ -110,7 +110,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 14,
     "status": 1702,
     "statusText": "已驻守",
@@ -350,9 +350,9 @@
    }
   ],
   "meta": {
-   "taskId": "tsk_dngy1a2xfx73_1pbh",
-   "createdAt": "2026-12-10T09:26:11.423Z",
-   "finishedAt": "2026-12-10T09:26:12.601Z"
+   "taskId": "tsk_dnhkubqr2nwc_2veq",
+   "createdAt": "2026-12-11T03:18:32.019Z",
+   "finishedAt": "2026-12-11T03:18:33.102Z"
   }
  }
 }
