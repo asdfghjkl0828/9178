@@ -1,6 +1,6 @@
 {
  "uid": "5678116",
- "fetched_at": "2026-12-17T02:15:51Z",
+ "fetched_at": "2026-12-17T09:37:55Z",
  "source": "rocodex.org (免费)",
  "quota_remaining": 2,
  "from_cache": false,
@@ -30,7 +30,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 26,
     "status": 1702,
     "statusText": "已驻守",
@@ -46,7 +46,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 25,
     "status": 1702,
     "statusText": "已驻守",
@@ -126,7 +126,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 25,
     "status": 1702,
     "statusText": "已驻守",
@@ -142,7 +142,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 3,
     "status": 1702,
     "statusText": "已驻守",
@@ -174,7 +174,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "普通",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 1,
     "status": 1702,
     "statusText": "已驻守",
@@ -350,9 +350,9 @@
    }
   ],
   "meta": {
-   "taskId": "tsk_dnmn9lccx38k_d6ar",
-   "createdAt": "2026-12-17T02:15:50.382Z",
-   "finishedAt": "2026-12-17T02:15:51.457Z"
+   "taskId": "tsk_dnmwo1xrgmae_dsya",
+   "createdAt": "2026-12-17T09:37:53.592Z",
+   "finishedAt": "2026-12-17T09:37:54.680Z"
   }
  }
 }
