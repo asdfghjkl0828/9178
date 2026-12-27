@@ -1,6 +1,6 @@
 {
  "uid": "5678116",
- "fetched_at": "2026-12-27T00:35:37Z",
+ "fetched_at": "2026-12-27T07:02:54Z",
  "source": "rocodex.org (免费)",
  "quota_remaining": 2,
  "from_cache": false,
@@ -126,7 +126,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "异色炫彩",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 1,
     "status": 1702,
     "statusText": "已驻守",
@@ -158,7 +158,7 @@
     "genderText": "雌性",
     "energy": 10,
     "mutationName": "异色炫彩",
-    "haveEgg": true,
+    "haveEgg": false,
     "feedRound": 1,
     "status": 1702,
     "statusText": "已驻守",
@@ -199,9 +199,9 @@
   ],
   "plants": [],
   "meta": {
-   "taskId": "tsk_dnv3eaho4e2t_10vsw",
-   "createdAt": "2026-12-27T00:35:35.992Z",
-   "finishedAt": "2026-12-27T00:35:37.079Z"
+   "taskId": "tsk_dnvbmtgb6qqo_12i59",
+   "createdAt": "2026-12-27T07:02:53.061Z",
+   "finishedAt": "2026-12-27T07:02:54.153Z"
   }
  }
 }
