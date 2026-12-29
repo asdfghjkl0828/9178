@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T02:54:56.656857+08:00",
-  "server_now": 1798484095,
-  "active_round": "20:00-24:00",
+  "updated_at": "2026-12-29T14:57:22.297913+08:00",
+  "server_now": 1798527441,
+  "active_round": "12:00-16:00",
   "rounds": {
     "3": {
       "label": "16:00-20:00",
@@ -84,15 +84,15 @@
       "label": "08:00-12:00",
       "items": [
         {
-          "name": "机械粉尘",
-          "price": "500",
-          "limit": "100",
-          "desc": "常见的炼金材料，蕴含少量机械系魔法，是合成技能石的主要触媒。",
-          "type": "炼金材料",
+          "name": "魔力果",
+          "price": "6000",
+          "limit": "20",
+          "desc": "不太常见的果实，精灵食用后获得能力提升。 “精灵食物营养科的研究总是不见进展，这么多年了精灵还在吃果子。”",
+          "type": "精灵喂养材料",
           "high_value": false,
           "recommend": false,
           "remain": "已结束",
-          "image": "https://patchwiki.biligame.com/images/rocom/thumb/1/1c/lcsenwszmlkz002ai6du9f32tbfpi19.png/100px-100138.png"
+          "image": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
         }
       ]
     },
@@ -100,15 +100,15 @@
       "label": "12:00-16:00",
       "items": [
         {
-          "name": "冰系粉尘",
-          "price": "500",
-          "limit": "100",
-          "desc": "常见的炼金材料，蕴含少量冰系魔法，是合成技能石的主要触媒。",
-          "type": "炼金材料",
+          "name": "炫彩蛋",
+          "price": "160w",
+          "limit": "1",
+          "desc": "蕴含着难以捉摸的魔力，必定孵化出“炫彩”外观、“了不起”天分的精灵。",
+          "type": "精灵蛋",
           "high_value": false,
-          "recommend": false,
-          "remain": "已结束",
-          "image": "https://patchwiki.biligame.com/images/rocom/thumb/a/a9/no0rhm0wky3e406wni3ef13z6zvfxw1.png/100px-100130.png"
+          "recommend": true,
+          "remain": "1小时2分钟",
+          "image": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
         }
       ]
     }
