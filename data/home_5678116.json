@@ -1,6 +1,6 @@
 {
  "uid": "5678116",
- "fetched_at": "2026-12-31T09:16:59Z",
+ "fetched_at": "2026-12-31T17:50:04Z",
  "source": "rocodex.org (免费)",
  "quota_remaining": 2,
  "from_cache": false,
@@ -9,7 +9,7 @@
   "homeName": "牢大",
   "roomLevel": 5,
   "homeLevel": 25,
-  "homeExperience": 2058849,
+  "homeExperience": 2071599,
   "comfortLevel": 100520,
   "residentPetCount": 11,
   "guardianPetName": "",
@@ -31,9 +31,9 @@
     "energy": 10,
     "mutationName": "异色",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3188/image.png"
    },
    {
@@ -47,9 +47,9 @@
     "energy": 10,
     "mutationName": "异色",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3188/image.png"
    },
    {
@@ -63,9 +63,9 @@
     "energy": 10,
     "mutationName": "异色",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3188/image.png"
    },
    {
@@ -79,9 +79,9 @@
     "energy": 10,
     "mutationName": "异色",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3188/image.png"
    },
    {
@@ -95,9 +95,9 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3189/image.png"
    },
    {
@@ -111,9 +111,9 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3121/image.png"
    },
    {
@@ -143,9 +143,9 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 1,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 2,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3121/image.png"
    },
    {
@@ -159,9 +159,9 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3121/image.png"
    },
    {
@@ -175,9 +175,9 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3122/image.png"
    },
    {
@@ -191,17 +191,17 @@
     "energy": 10,
     "mutationName": "异色炫彩",
     "haveEgg": false,
-    "feedRound": 2,
-    "status": 1702,
-    "statusText": "已驻守",
+    "feedRound": 3,
+    "status": 1701,
+    "statusText": "状态 1701",
     "icon": "/images/spirits/3123/image.png"
    }
   ],
   "plants": [],
   "meta": {
-   "taskId": "tsk_dnysznh4bvsu_1kl7a",
-   "createdAt": "2026-12-31T09:16:57.522Z",
-   "finishedAt": "2026-12-31T09:16:58.593Z"
+   "taskId": "tsk_dnz3wi6fhajx_1lqc0",
+   "createdAt": "2026-12-31T17:50:03.108Z",
+   "finishedAt": "2026-12-31T17:50:04.198Z"
   }
  }
 }
