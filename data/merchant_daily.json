@@ -1,23 +1,12 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T00:35:24.826551+08:00",
-  "server_now": 1798821324,
-  "active_round": "20:00-24:00",
+  "updated_at": "2027-01-02T13:55:35.900704+08:00",
+  "server_now": 1798869335,
+  "active_round": "12:00-16:00",
   "rounds": {
     "1": {
       "label": "08:00-12:00",
       "items": [
-        {
-          "name": "炫彩蛋",
-          "price": "160w",
-          "limit": "1",
-          "desc": "蕴含着难以捉摸的魔力，必定孵化出“炫彩”外观、“了不起”天分的精灵。",
-          "type": "精灵蛋",
-          "high_value": false,
-          "recommend": true,
-          "remain": "已结束",
-          "image": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_d3f07a7c316e2b71dc3e5fc1871bd6da.png"
-        },
         {
           "name": "调温球",
           "price": "3000",
@@ -26,8 +15,19 @@
           "type": "特制咕噜球",
           "high_value": false,
           "recommend": true,
-          "remain": "已结束",
+          "remain": "10小时4分钟",
           "image": "https://patchwiki.biligame.com/images/rocom/thumb/0/0d/2fx8i8qxb62s1sj8dn08h9vhsnsim1t.png/100px-Img_tiaowenqiu.png"
+        },
+        {
+          "name": "武系粉尘",
+          "price": "500",
+          "limit": "100",
+          "desc": "常见的炼金材料，蕴含少量武系魔法，是合成技能石的主要触媒。",
+          "type": "炼金材料",
+          "high_value": false,
+          "recommend": false,
+          "remain": "已结束",
+          "image": "https://patchwiki.biligame.com/images/rocom/thumb/2/23/su3uy9wfjwvx3ifjaia3l88j2kjr5mg.png/100px-100135.png"
         }
       ]
     },
@@ -73,15 +73,15 @@
       "label": "12:00-16:00",
       "items": [
         {
-          "name": "魔力果",
-          "price": "6000",
-          "limit": "20",
-          "desc": "不太常见的果实，精灵食用后获得能力提升。 “精灵食物营养科的研究总是不见进展，这么多年了精灵还在吃果子。”",
-          "type": "精灵喂养材料",
+          "name": "黑晶琉璃",
+          "price": "1000",
+          "limit": "100",
+          "desc": "比较常用的炼金材料，可以用来合成咕噜球和技能石。 “我的阿米亚特说这玩意儿太香了，嚼起来有些呛口，像火山灰，有纯正的拉布朗矿山味道。”",
+          "type": "炼金材料",
           "high_value": false,
-          "recommend": false,
-          "remain": "已结束",
-          "image": "https://patchwiki.biligame.com/images/rocom/thumb/c/c6/5qe6rcdtfxe1gsrvgj3lrn033athx9p.png/100px-100668.png"
+          "recommend": true,
+          "remain": "2小时4分钟",
+          "image": "https://patchwiki.biligame.com/images/rocom/thumb/b/bc/khe20j8lwkt1bg9g4b0gbnsff48g93c.png/100px-100628.png"
         },
         {
           "name": "神奇的蛋",
@@ -91,8 +91,19 @@
           "type": "精灵蛋",
           "high_value": false,
           "recommend": false,
-          "remain": "已结束",
+          "remain": "2小时4分钟",
           "image": "//img.71acg.net/whd~hykb/comm/hd_admin_upload_2982_5390e1a946446e64d929ad89a3ad3eed.png"
+        },
+        {
+          "name": "火系粉尘",
+          "price": "500",
+          "limit": "100",
+          "desc": "常见的炼金材料，蕴含少量火系魔法，是合成技能石的主要触媒。",
+          "type": "炼金材料",
+          "high_value": false,
+          "recommend": false,
+          "remain": "2小时4分钟",
+          "image": "https://patchwiki.biligame.com/images/rocom/thumb/a/a6/a5v60zfm9ivyri166tias4efjnp5vyt.png/100px-100122.png"
         }
       ]
     },
